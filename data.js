@@ -16,11 +16,11 @@ window.PORTFOLIO = {
   },
 
   uptime: {
-    body: "GetGobble is a growth platform for quick-service restaurants, powered by online ordering and integrated POS technology. I own and maintain the multi-tenant platform end to end — TypeScript, PostgreSQL, AWS, Stripe Connect — with 15+ restaurants live on dedicated domains and 1,500+ orders ($75K+ volume) in the first operating quarter.",
+    body: "GetGobble is a growth platform for quick-service restaurants, powered by online ordering and integrated POS technology. I own and maintain the multi-tenant platform end to end — TypeScript, PostgreSQL, AWS, Stripe — serving 30+ brands and processing over 1,500 orders ($80K+ volume) per month.",
     stats: [
-      { value: '15+', label: 'restaurants live' },
-      { value: '$75K+', label: 'order volume' },
-      { value: '1,500+', label: 'orders facilitated' },
+      { value: '30+', label: 'brands live' },
+      { value: '$80K+', label: 'monthly volume' },
+      { value: '1,500+', label: 'orders / month' },
     ],
   },
 
@@ -38,19 +38,20 @@ window.PORTFOLIO = {
       org: 'GetGobble',
       date: 'Nov 2025 – Present',
       current: true,
-      tags: ['TypeScript', 'PostgreSQL', 'AWS', 'Stripe Connect', 'Redis', 'LavinMQ'],
+      tags: ['TypeScript', 'PostgreSQL', 'AWS', 'Stripe', 'Sentry', 'Docker'],
       bullets: [
-        'Own and maintain a multi-tenant online ordering platform serving 15+ restaurants and processing over 1,500 orders ($75K+ volume) in the first operating quarter (TypeScript, PostgreSQL, AWS, Stripe Connect).',
-        'Rearchitected the data model from brand isolation to store isolation, extending the platform to multi-location businesses, executed as a live migration with zero data loss.',
-        'Eliminated silent order loss by diagnosing frequent WebSocket reconnections on kitchen devices, adding keepalives and hardening the connection state machine to stabilize long-lived sessions.',
-        'Built an order-processing pipeline on Redis and LavinMQ that holds in-flight orders with retry and reconciliation paths, isolating third-party failures to keep fulfillment reliable.',
-        'Covered critical customer and kitchen flows with a test suite spanning unit, integration, and e2e layers.',
+        'Own and maintain a multi-tenant TypeScript and PostgreSQL ordering platform on AWS, serving 30+ brands and processing over 1,500 orders ($80K+ volume) per month through Stripe.',
+        'Resolved silent order loss from dropped kitchen WebSocket connections through keepalives and a connection state machine, sustaining 99%+ order confirmation.',
+        'Built observability and monitoring for critical user paths with Sentry and audited them daily, isolating a multi-store connectivity loss to ISP dual-stack router updates and shipping a same-day IPv4-first patch.',
+        'Rearchitected the PostgreSQL data model from brand isolation to store isolation, extending the platform to multi-location businesses, executed as a live migration with zero data loss.',
+        'Cut menu load latency by 60% (1.2s to 500ms) through edge caching and WebP image transforms.',
+        'Built CI/CD with GitHub Actions to gate pull requests on Jest and Playwright suites spanning unit, integration, API, and end-to-end layers, deploying from staging to production on Docker and EC2.',
       ],
     },
     {
       id: 'cultureplex',
       kicker: 'Research',
-      role: 'Undergraduate Research Assistant',
+      role: 'Machine Learning Research Assistant',
       org: 'Western University, CulturePlex Lab',
       date: 'Sep 2023 – Apr 2024',
       current: false,
@@ -69,7 +70,7 @@ window.PORTFOLIO = {
       current: false,
       tags: ['Ruby on Rails', 'RSpec', 'Selenium', 'Search'],
       bullets: [
-        'Contributed to Alias Search, a paid feature condensing complex multi-filter searches into reusable terms for thousands of users, supporting a 13% increase in MRR.',
+        'Contributed to Alias Search, a paid feature on a life-sciences sales-intelligence platform, condensing complex multi-filter searches into reusable terms for thousands of users and supporting a 13% increase in MRR.',
         'Built an internal dashboard surfacing failures in the core data-scraping pipeline (job status, failure history), centralizing visibility to critical failure points and reducing reliance on faulty third-party services.',
         'Maintained ~90% test coverage using RSpec and Selenium (e2e) while participating in peer code reviews across a mature Ruby on Rails codebase.',
       ],
@@ -105,7 +106,7 @@ window.PORTFOLIO = {
     {
       id: 'aero',
       kicker: 'Project',
-      role: 'Computer Vision Lead',
+      role: 'Computer Vision Subsystem Lead',
       org: 'Western Aero Design Club',
       date: 'Student team · SAE International',
       name: 'Western Aero Design',
@@ -136,7 +137,7 @@ window.PORTFOLIO = {
     {
       id: 'petglance',
       kicker: 'Capstone',
-      role: 'Capstone Project Lead',
+      role: 'Capstone Project Member',
       org: 'PetGlance',
       date: 'Capstone · Independent',
       name: 'PetGlance',
@@ -146,7 +147,7 @@ window.PORTFOLIO = {
       pitchEmbed: 'https://pitch.com/v/petglance-fr6nx8',
       bullets: [
         'Built a real-time pet-monitoring application backed by a quantized CV classifier on a Raspberry Pi, a WebRTC streaming layer with per-device stream isolation, and an API layer coordinating authentication and processing.',
-        'Designed an event-driven detection pipeline that gates expensive processing behind lightweight on-device detection, cutting compute and API cost.',
+        'Designed an event-driven detection pipeline that gates Gemini multimodal inference behind lightweight on-device detection and cheap server-side checks, cutting compute and API cost.',
       ],
     },
   ],
@@ -182,5 +183,10 @@ window.PORTFOLIO = {
     'Kubernetes',
     'Selenium',
     'Stripe',
+    'Git',
+    'GitHub Actions',
+    'Jira',
+    'Bitbucket',
+    'Confluence',
   ],
 };
